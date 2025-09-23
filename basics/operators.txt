@@ -1,0 +1,7 @@
++
+-
+*
+/
+% modulus - remainder 5%2=1
+// int div 5//2=2
+** power-expotential 

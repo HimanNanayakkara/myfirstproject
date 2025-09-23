@@ -1,0 +1,8 @@
+lowerCamelCase js,j
+UpperCamelCase js,j
+snake_case py
+SCREAMING_CASE  py
+kebab-case css
+
+
+string='don\'t care'    escape sequence =  \
